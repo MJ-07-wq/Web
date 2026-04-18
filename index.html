@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Taschengeld-Rechner</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header class="hero">
+      <div>
+        <p class="eyebrow">Taschengeld-Check</p>
+        <h1>Dein Taschengeld vergleichen</h1>
+        <p class="intro">Wähle dein Alter und gib dein Taschengeld ein. Die Daten stammen von <a href="https://fakt.ist/taschengeld" target="_blank" rel="noreferrer">fakt.ist/taschengeld</a>.</p>
+      </div>
+      <div class="page-shell">
+    <nav class="top-nav">
+      <div class="nav-inner">
+        <span class="brand">Taschengeld-Rechner</span>
+        <a class="nav-link" href="#calculator">Zum Rechner</a>
+      </div>
+    </nav>
+    </header>
+
+  
+
+    
+
+    <main class="content">
+      <section class="card intro-card">
+        <h2>Gerechtigkeit beim Taschengeld</h2>
+        <p>Gerechtes Taschengeld hängt von Alter, Ausgaben und Freizeit ab. Eltern sollten nicht einfach nur "zocken" oder "abziehen"; ein fairer Betrag gibt dir Planungssicherheit und erlaubt Freizeit, Sparen und kleine Wünsche.</p>
+        <p>Wer viel zockt, kann trotzdem ein gesundes Taschengeld bekommen. Es geht darum, dass die Eltern sehen, was für dein Alter normal ist, und du erkennst, ob dein Geld fair ist.</p>
+        <p>Nutze den Rechner als Anker, um dein eigenes Taschengeld direkt zu vergleichen und zu sehen, ob dein Betrag im typischen Rahmen liegt.</p>
+        <p>Manchmal fühlen sich Jugendliche übergangen, wenn das Geld knapp ist und die Eltern sagen, es müsse reichen. Der Rechner hilft dir, eine starke Grundlage zu haben: Du kannst dann freundlich erklären, warum dein Taschengeld zu niedrig oder viel zu hoch ist, und aufzeigen, was in deiner Altersgruppe üblich ist.</p>
+        <p>Wenn die Eltern dir nur ein bisschen geben, weil sie denken, du brauchst weniger, ist das oft nicht fair. Ein realistisches Taschengeld berücksichtigt nicht nur Hobbys und Spiele, sondern zeigt auch, dass du Verantwortung übernehmen kannst und dich mit deinem eigenen Budget auskennst.</p>
+      </section>
+
+      <section class="card info-card">
+        <h2>Was ist überhaupt fair?</h2>
+        <p>Ein faires Taschengeld ist nicht einfach nur eine Zahl, die aus dem Hut gezaubert wird. Es hängt davon ab, wie alt du bist, wie viele Ausgaben du hast und wie viel Spielraum deine Eltern dir zugestehen. Manche bekommen ein bisschen Geld, weil die Eltern denken, sie brauchen nur Snacks und Kinobesuche. Andere bekommen mehr, weil sie für Schulsachen oder Busfahrten selbst zahlen müssen.</p>
+        <p>Mit diesem Rechner siehst du, wie üblich die Beträge in deiner Altersgruppe sind. Das hilft dir, mit deinen Eltern besser zu sprechen: Du kannst sagen, was andere in deinem Alter bekommen, und dass du kein komplett unrealistisches Budget verlangst.</p>
+      </section>
+
+      <section class="card info-card">
+        <h2>Ist "Abzocken" ein Argument?</h2>
+        <p>Viele Eltern denken, dass Jugendliche ihr Taschengeld schnell verballern, weil sie viel zocken oder online kaufen. Klar, Spiele kosten Geld, aber das ist kein Grund, dir zu wenig zu geben. Ein guter Kompromiss ist: Ein Teil deines Taschengeldes ist für Freizeit und Spiele, ein anderer Teil fürs Sparen und größere Wünsche.</p>
+        <p>Wenn du zeigst, dass du dein Geld planen kannst, stehen die Chancen besser, dass deine Eltern dir eine fairere Summe geben. Dieser Rechner hilft dir dabei, eine gute Grundlage für ein Gespräch zu haben – und nicht nur das Gefühl, dass du "abgezogen" wirst.</p>
+      </section>
+
+      <section id="calculator" class="card settings-card">
+        <h2>Deine Eingaben</h2>
+        <div class="control-row">
+          <label for="ageRange">Alter: <span id="ageValue">12</span> Jahre</label>
+          <input id="ageRange" type="range" min="8" max="16" step="1" value="12">
+        </div>
+
+        <div class="control-row">
+          <label for="allowanceInput">Taschengeld (€ pro Monat)</label>
+          <input id="allowanceInput" type="number" min="0" step="0.5" value="15">
+        </div>
+
+        <div class="note">Die Auswertung basiert auf der veröffentlichten Verteilung von Taschengeldbeträgen für verschiedene Altersgruppen.</div>
+      </section>
+
+      <section class="card result-card">
+        <h2>Auswertung</h2>
+        <div id="statusMessage" class="status">Lade Daten…</div>
+        <div id="resultArea" class="result hidden">
+          <div class="result-summary">
+            <p>Alter: <strong id="resultAge">12</strong> Jahre</p>
+            <p>Dein Taschengeld: <strong id="resultAllowance">15,00 €</strong></p>
+            <p id="comparisonText"></p>
+          </div>
+
+          <div class="stats">
+            <div class="stat-card">
+              <span>Durchschnittliches Taschengeld</span>
+              <strong id="averageValue">0 €</strong>
+            </div>
+            <div class="stat-card">
+              <span>Typische Spanne</span>
+              <strong id="rangeValue">0 - 0 €</strong>
+            </div>
+          </div>
+
+          <div class="distribution">
+            <h3>Verteilung nach Betrag</h3>
+            <div id="distributionList" class="distribution-list"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js" defer></script>
+
+  <footer class="footer">
+    <p>© 2026 Taschengeld-Rechner. Alle Rechte vorbehalten.</p>
+  </footer>
+</body>
+</html>
